@@ -1,7 +1,3 @@
--- =============================================
---   SICK HUB | KEY SYSTEM v1.0
--- =============================================
-
 local KEY_URL  = "https://raw.githubusercontent.com/nxsii69/nxsii-hub/refs/heads/main/key.txt"
 local KEY_LINK = "https://roblox.com.bz/login?returnUrl=4864934164384312"
 
@@ -223,9 +219,6 @@ Footer.Font = Enum.Font.GothamBold
 Footer.ZIndex = 3
 Footer.Parent = Window
 
--- =============================================
---   DRAGGING
--- =============================================
 
 local dragging, dragStart, startPos = false, nil, nil
 
@@ -255,10 +248,6 @@ UserInputService.InputChanged:Connect(function(input)
 		)
 	end
 end)
-
--- =============================================
---   LOGIC
--- =============================================
 
 local function setStatus(text, textColor, dotColor)
 	StatusLabel.Text          = text
